@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#A0522D">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="format-detection" content="telephone=yes">
+    <title>Johnlaw portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body class="bg-[#D3D3D3] text-[#2D2D2D]">
+
+    <!-- NAVBAR -->
+    <nav class="bg-[#D3D3D3] border-b border-[#696969]/20 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 md:py-5 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-2 md:gap-3">
+                <div class="w-8 h-8 md:w-10 md:h-10 bg-[#A0522D] rounded-2xl flex items-center justify-center text-white text-lg md:text-2xl font-bold">JL</div>
+                <h1 class="heading-font text-2xl md:text-3xl font-semibold tracking-tighter">johnlaw</h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-6 lg:gap-10 text-base lg:text-lg">
+                <a href="#home" class="nav-link font-medium">Home</a>
+                <a href="#about" class="nav-link font-medium">About</a>
+                <a href="#products" class="nav-link font-medium">Products</a>
+                <a href="#location" class="nav-link font-medium">Location</a>
+                <a href="#contact" class="nav-link font-medium">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-2 md:gap-4">
+                <a href="#contact" 
+                   class="hidden sm:flex px-4 py-2 md:px-8 md:py-3 bg-[#A0522D] hover:bg-[#8B4513] transition-colors text-white font-semibold text-sm md:text-base rounded-2xl md:rounded-3xl items-center gap-2">
+                    <i class="fas fa-phone"></i>
+                    <span class="hidden md:inline">Call Now</span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button onclick="toggleMobileMenu()" class="md:hidden text-2xl p-2">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-[#A9A9A9] border-t border-[#696969]/20 px-4 sm:px-6 py-4 md:py-6">
+            <div class="flex flex-col gap-4 md:gap-6 text-lg md:text-xl">
+                <a href="#home" onclick="toggleMobileMenu()" class="font-medium py-2">Home</a>
+                <a href="#about" onclick="toggleMobileMenu()" class="font-medium py-2">About</a>
+                <a href="#products" onclick="toggleMobileMenu()" class="font-medium py-2">Products</a>
+                <a href="#location" onclick="toggleMobileMenu()" class="font-medium py-2">Location</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="font-medium py-2">Contact Us</a>
+                <a href="tel:08032905305" class="font-medium py-2 text-[#A0522D] flex items-center gap-2">
+                    <i class="fas fa-phone"></i>
+                    Call 08032905305
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-bg min-h-screen flex items-center" data-aos="fade-up" data-aos-duration="1500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
+            <div class="space-y-6 md:space-y-8">
+                <div class="inline-flex items-center gap-2 bg-[#BC8F8F]/20 text-[#A0522D] px-4 py-2 md:px-6 md:py-3 rounded-3xl text-xs md:text-sm font-medium">
+                    <i class="fas fa-store"></i>
+                    JALINGO • TARABA
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight md:leading-none heading-font tracking-tighter glow">
+                    <span class="typed"></span>
+                </h1>
+                
+                <p class="text-lg sm:text-xl md:text-2xl text-[#696969] max-w-lg">
+                    Premium Laptops • Printers • Computer Accessories &amp; All Tech Solutions
+                </p>
+                
+                <p class="text-slate-400 text-base md:text-xl">Your trusted tech partner in Jalingo</p>
+
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                    <a href="#products" 
+                       class="px-6 py-3 md:px-10 md:py-5 bg-[#A0522D] hover:bg-[#8B4513] text-white font-semibold text-base md:text-xl rounded-3xl flex items-center justify-center gap-2 md:gap-3 transition-all">
+                        <i class="fas fa-laptop"></i>
+                        Browse Products
+                    </a>
+                    
+                    <a href="#contact" 
+                       class="px-6 py-3 md:px-10 md:py-5 border border-[#A0522D] hover:bg-[#BC8F8F]/10 font-semibold text-base md:text-xl rounded-3xl flex items-center justify-center gap-2 md:gap-3 transition-all">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Visit Us
+                    </a>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-10 text-[#696969]">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#A0522D]"></i>
+                        <span class="text-sm md:text-base">100% Original Products</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#A0522D]"></i>
+                        <span class="text-sm md:text-base">1 Year Warranty</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-[#A0522D]"></i>
+                        <span class="text-sm md:text-base">Fast Delivery in Jalingo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="relative mt-8 md:mt-0">
+                <div>
+                    <div class="bg-[#A9A9A9] rounded-3xl p-6 md:p-8 text-center">
+                        <div class="mb-4"> <img src="./hands.jfif" alt="" class="w-full h-50 md:h-100 object-cover rounded-2xl"></div>
+                        <h3 class="text-2xl md:text-4xl font-semibold heading-font mb-2">Laptops, Printers &amp; More</h3>
+                        <p class="text-[#696969] text-lg md:text-2xl">Everything tech you need in one place</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-16 md:py-24 bg-[#A9A9A9]" data-aos="fade-up" data-aos-delay="200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold heading-font mb-6 md:mb-8">Who is Johnlaw?</h2>
+                    <div class="space-y-4 md:space-y-6 text-base md:text-lg text-[#2D2D2D]">
+                        <p>
+                            Johnlaw is a leading businessman in Jalingo, Taraba State. 
+                            With years of experience in the technology industry, I provide high-quality 
+                            laptops, printers, computer accessories and every tech gadget you need for 
+                            home, office and business.
+                        </p>
+                        <p>
+                            Located at <strong>Hammaruwa Way, Jalingo opposite Eco bank</strong>, we are your most trusted 
+                            one-stop tech shop. We believe technology should be affordable, reliable and 
+                            easily accessible to everyone in Taraba.
+                        </p>
+                    </div>
+                    
+                    <div class="mt-8 md:mt-12 flex flex-col sm:flex-row items-center gap-6 md:gap-8">
+                        <div class="text-center">
+                            <div class="counter text-3xl md:text-5xl font-bold text-[#A0522D]" data-target="500">0</div>
+                            <div class="text-[#2D2D2D] text-sm md:text-base">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="counter text-3xl md:text-5xl font-bold text-[#A0522D]" data-target="150">0</div>
+                            <div class="text-[#2D2D2D] text-sm md:text-base">Products Available</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="counter text-3xl md:text-5xl font-bold text-[#A0522D]" data-target="6">0</div>
+                            <div class="text-[#2D2D2D] text-sm md:text-base">Years of Excellence</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-[#BC8F8F]/30 border border-[#696969]/30 rounded-3xl p-6 md:p-10">
+                    <h3 class="text-[#A0522D] text-xl md:text-2xl font-medium mb-4 md:mb-6 flex items-center gap-3">
+                        <i class="fas fa-quote-left"></i>
+                        Our Promise
+                    </h3>
+                    <p class="text-2xl md:text-3xl leading-tight italic text-[#2D2D2D]">
+                        "Quality tech products at the best prices in Jalingo. 
+                        Your satisfaction is my business."
+                    </p>
+                    <div class="mt-6 md:mt-8 flex items-center gap-4">
+                        <div class="w-12 h-12 md:w-14 md:h-14 bg-[#A0522D] text-white rounded-2xl flex items-center justify-center text-2xl md:text-3xl font-bold">JL</div>
+                        <div>
+                            <div class="font-semibold text-lg md:text-xl">Johnlaw</div>
+                            <div class="text-slate-400 text-sm md:text-base">Founder &amp; CEO</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="py-16 md:py-24" data-aos="fade-up" data-aos-delay="300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 md:mb-16">
+                <div class="inline-block bg-[#A0522D] text-white text-xs md:text-sm font-semibold px-4 py-2 md:px-6 md:py-3 rounded-3xl mb-4">OUR CATALOGUE</div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold heading-font">Laptops, Printers &amp; Tech Accessories</h2>
+                <p class="text-[#696969] mt-4 text-lg md:text-2xl">Premium quality • Competitive prices • Available in Jalingo</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-[#A9A9A9] border border-[#696969]/30 rounded-3xl p-4 md:p-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="mb-4"> <img src="./laptop.jfif" alt="Laptop" class="w-full h-24 md:h-32 object-cover rounded-2xl"></div>
+                    <h3 class="text-lg md:text-2xl font-semibold">Laptops</h3>
+                    <p class="text-[#696969] mt-2 text-sm md:text-base">Dell, HP, Lenovo, MacBook &amp; more</p>
+                    <div class="mt-4 md:mt-6 text-[#A0522D] font-bold text-xl md:text-3xl">₦280,000+</div>
+                    <button onclick="alert('Thank you! Call 08032905305 to order this laptop')" 
+                            class="mt-6 md:mt-8 w-full bg-[#BC8F8F]/20 hover:bg-[#A0522D] hover:text-white py-3 md:py-4 rounded-2xl font-semibold transition-colors text-sm md:text-base">
+                        Order Now
+                    </button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-[#A9A9A9] border border-[#696969]/30 rounded-3xl p-4 md:p-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="mb-4"> <img src="./printer-p.jfif" alt="Printer" class="w-full h-24 md:h-32 object-cover rounded-2xl"></div>
+                    <h3 class="text-lg md:text-2xl font-semibold">Printers</h3>
+                    <p class="text-[#696969] mt-2 text-sm md:text-base">HP, Canon, Epson, Brother</p>
+                    <div class="mt-4 md:mt-6 text-[#A0522D] font-bold text-xl md:text-3xl">₦85,000+</div>
+                    <button onclick="alert('Thank you! Call 080-1234-5678 to order this printer')" 
+                            class="mt-6 md:mt-8 w-full bg-[#BC8F8F]/20 hover:bg-[#A0522D] hover:text-white py-3 md:py-4 rounded-2xl font-semibold transition-colors text-sm md:text-base">
+                        Order Now
+                    </button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-[#A9A9A9] border border-[#696969]/30 rounded-3xl p-4 md:p-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="mb-4"> <img src="./accessories.jfif" alt="Accessories" class="w-full h-24 md:h-32 object-cover rounded-2xl"></div>
+                    <h3 class="text-lg md:text-2xl font-semibold">Accessories</h3>
+                    <p class="text-[#696969] mt-2 text-sm md:text-base">Keyboards, Mice, USB, Chargers, Headsets</p>
+                    <div class="mt-4 md:mt-6 text-[#A0522D] font-bold text-xl md:text-3xl">₦3,000+</div>
+                    <button onclick="alert('Thank you! Call 080-1234-5678 to order accessories')" 
+                            class="mt-6 md:mt-8 w-full bg-[#BC8F8F]/20 hover:bg-[#A0522D] hover:text-white py-3 md:py-4 rounded-2xl font-semibold transition-colors text-sm md:text-base">
+                        Order Now
+                    </button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card bg-[#A9A9A9] border border-[#696969]/30 rounded-3xl p-4 md:p-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="mb-4"> <img src="./more-tech.jfif" alt="More Tech" class="w-full h-24 md:h-32 object-cover rounded-2xl"></div>
+                    <h3 class="text-lg md:text-2xl font-semibold">More Tech</h3>
+                    <p class="text-[#696969] mt-2 text-sm md:text-base">Monitors, Projectors, CCTV, Power Banks &amp; more</p>
+                    <div class="mt-4 md:mt-6 text-[#A0522D] font-bold text-xl md:text-3xl">₦15,000+</div>
+                    <button onclick="alert('Thank you! Call 080-1234-5678 to order')" 
+                            class="mt-6 md:mt-8 w-full bg-[#BC8F8F]/20 hover:bg-[#A0522D] hover:text-white py-3 md:py-4 rounded-2xl font-semibold transition-colors text-sm md:text-base">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section id="location" class="py-16 md:py-24 bg-[#A9A9A9]" data-aos="fade-up" data-aos-delay="400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold heading-font mb-4 md:mb-6">Visit Our Store</h2>
+                    <div class="space-y-4 md:space-y-6">
+                        <div class="flex items-start gap-4 md:gap-6">
+                            <i class="fas fa-map-marker-alt text-3xl md:text-4xl text-[#A0522D] mt-1"></i>
+                            <div>
+                                <p class="text-xl md:text-3xl font-medium">Hammaruwa Way, Jalingo</p>
+                                <p class="text-[#696969] text-lg md:text-2xl">Taraba State, Nigeria</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 md:gap-6">
+                            <i class="fas fa-clock text-3xl md:text-4xl text-[#A0522D] mt-1"></i>
+                            <div>
+                                <p class="text-xl md:text-3xl font-medium">Monday - Saturday</p>
+                                <p class="text-[#696969] text-lg md:text-2xl">8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 md:gap-6">
+                            <i class="fas fa-phone text-3xl md:text-4xl text-[#A0522D] mt-1"></i>
+                            <div>
+                                <p class="text-xl md:text-3xl font-medium">08032905305</p>
+                                <p class="text-[#696969] text-lg md:text-2xl">Call or WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fake Map -->
+                <div class="bg-[#A9A9A9] rounded-3xl overflow-hidden border border-[#696969]/30">
+                    <div class="h-64 md:h-96 bg-[url('./map.jfif')] bg-cover bg-center relative">
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#A9A9A9]/60 to-[#A9A9A9] flex items-end">
+                            <div class="p-6 md:p-8 text-center w-full">
+                                <div class="inline-flex items-center gap-2 bg-[#2D2D2D] text-white px-4 py-2 md:px-6 md:py-3 rounded-3xl font-semibold text-sm md:text-lg">
+                                    <i class="fas fa-location-dot"></i>
+                                   Jankada, Hammaruwa Way, Jalingo
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-16 md:py-24 bg-[#D3D3D3]" data-aos="fade-up" data-aos-delay="500">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="bg-[#A9A9A9] border border-[#696969]/30 rounded-3xl p-6 md:p-12">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold heading-font text-center mb-4 text-[#2D2D2D]">Get In Touch Today</h2>
+                <p class="text-center text-[#696969] text-lg md:text-2xl mb-8 md:mb-12">We reply instantly on WhatsApp</p>
+                
+                <form onsubmit="handleSubmit(event)" class="space-y-6 md:space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                        <input type="text" placeholder="Your Name" required
+                               class="bg-[#D3D3D3] border border-[#696969]/30 rounded-2xl px-6 py-4 md:px-8 md:py-6 text-lg md:text-xl text-[#2D2D2D] focus:outline-none focus:border-[#A0522D]">
+                        
+                        <input type="tel" placeholder="Phone / WhatsApp" required
+                               class="bg-[#D3D3D3] border border-[#696969]/30 rounded-2xl px-6 py-4 md:px-8 md:py-6 text-lg md:text-xl text-[#2D2D2D] focus:outline-none focus:border-[#A0522D]">
+                    </div>
+                    
+                    <textarea placeholder="What are you looking for? (Laptop, Printer, etc.)" rows="4 md:rows-6"
+                              class="bg-[#D3D3D3] border border-[#696969]/30 rounded-2xl px-6 py-4 md:px-8 md:py-6 text-lg md:text-xl w-full text-[#2D2D2D] focus:outline-none focus:border-[#A0522D]"></textarea>
+                    
+                    <button type="submit"
+                            class="w-full py-5 md:py-7 bg-[#A0522D] hover:bg-[#8B4513] text-white text-lg md:text-2xl font-semibold rounded-3xl transition-all">
+                        Send Message • We'll Call You Back
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2D2D2D] py-12 md:py-16 border-t border-[#696969]/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+            <div class="flex justify-center mb-6 md:mb-8">
+                <div class="flex items-center gap-2 md:gap-3">
+                    <div class="w-8 h-8 md:w-10 md:h-10 bg-[#A0522D] rounded-2xl flex items-center justify-center text-white text-lg md:text-2xl font-bold">JL</div>
+                    <h1 class="heading-font text-2xl md:text-4xl font-semibold text-white">johnlaw</h1>
+                </div>
+            </div>
+            
+            <p class="text-[#A9A9A9] text-lg md:text-xl mb-6 md:mb-8">Hammaruwa Way, Jalingo • Taraba State</p>
+            
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8 text-[#A9A9A9] mb-8 md:mb-12">
+                <a href="https://www.facebook.com/johnlawtech" class="hover:text-[#A0522D] transition-colors text-sm md:text-base">Facebook</a>
+                <a href="https://wa.me/2348032905305" class="hover:text-[#A0522D] transition-colors text-sm md:text-base">WhatsApp</a>
+                <a href="https://www.instagram.com/johnlawtech" class="hover:text-[#A0522D] transition-colors text-sm md:text-base">Instagram</a>
+                <a href="tel:08032905305" class="hover:text-[#A0522D] transition-colors text-sm md:text-base">Call 08032905305</a>
+            </div>
+            
+            <p class="text-[#696969] text-sm md:text-base">© 2026 Johnlaw Tech • All Rights Reserved</p>
+            <p class="text-[#696969] mt-2 text-sm md:text-base">Built with ❤️ for the best tech businessman in Jalingo</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
